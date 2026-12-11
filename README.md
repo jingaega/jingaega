@@ -4,7 +4,7 @@
 
 I build full-stack enterprise resource planning (ERP) software and study Informatics at Telkom University. My research uses machine learning to analyze gene expression data, with a particular interest in how sample quality affects model evaluation.
 
-- Full-Stack Developer at PT SERIO PRIMA INDOTEK
+- Full-Stack Developer
 - Informatics undergraduate at Telkom University, Indonesia
 - Former exchange student and student researcher at Kanazawa University, Japan
 
