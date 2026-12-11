@@ -1,8 +1,8 @@
 # Hi, I'm Sora (Suara Jingga Yoe)
 
-**Full-Stack Developer · Informatics Undergraduate · Bioinformatics & Machine Learning**
+**Full-stack developer building ERP software · Machine learning and bioinformatics**
 
-I work on software engineering and applied machine learning, with a growing research interest in computational genomics. I enjoy building practical systems and exploring computational approaches to biological problems.
+I build full-stack enterprise resource planning (ERP) software and study Informatics at Telkom University. My research uses machine learning to analyze gene expression data, with a particular interest in how sample quality affects model evaluation.
 
 - Full-Stack Developer at PT SERIO PRIMA INDOTEK
 - Informatics undergraduate at Telkom University, Indonesia
@@ -35,8 +35,8 @@ I work on software engineering and applied machine learning, with a growing rese
 - **Infrastructure:** PostgreSQL, Docker, Nginx, Git
 - **Design:** Figma
 
-## Current direction
+## Research
 
-I am interested in the intersection of software engineering, machine learning, and biology, particularly computational approaches to understanding genomic data.
+I studied and worked as a student researcher at Kanazawa University during my 2026 exchange. My undergraduate research at Telkom University examines tissue-quality confounding in machine learning models for schizophrenia classification using post-mortem brain gene expression data.
 
----
+[ICIMCIS 2026 conference program](https://2026.icimcis.org/parallel-session-day-2/)
