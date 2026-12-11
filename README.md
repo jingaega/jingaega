@@ -1,16 +1,42 @@
-# Hi, I'm Sora
+# Hi, I'm Sora (Suara Jingga Yoe)
 
-Aspiring Software Developer sharing about my journey and learnings in tech<br/><br> Studying Computer Science at Telkom University, Bandung, Indonesia<br/><br> Currently learning about Flutter and Mobile Development<br/><br> You can find me on IG: @jinggayoe
+**Full-Stack Developer · Informatics Undergraduate · Bioinformatics & Machine Learning**
 
+I work on software engineering and applied machine learning, with a growing research interest in computational genomics. I enjoy building practical systems and exploring computational approaches to biological problems.
 
-## Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=flat&logo=ClipStudioPaint&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white)
-## GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jingaega&theme=onedark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=jingaega&theme=onedark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jingaega&theme=onedark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- Full-Stack Developer at PT SERIO PRIMA INDOTEK
+- Informatics undergraduate at Telkom University, Indonesia
+- Former exchange student and student researcher at Kanazawa University, Japan
 
-## GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=jingaega&theme=default&no-frame=true&no-bg=true&margin-w=4)
+[LinkedIn](https://www.linkedin.com/in/suara-jingga-yoe-3867431a0/)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Areas of interest
+
+| Software engineering | Machine learning & research |
+| --- | --- |
+| Full-stack applications and enterprise systems | Applied machine learning and statistical analysis |
+| Database design and application infrastructure | Bioinformatics and gene expression analysis |
+| Mobile development and user-centered design | Computational genomics |
+
+## Selected public projects
+
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [ADIKARA 2026 — Tweet Likes Prediction](https://github.com/jingaega/adikara2026-likes-ft) | Team competition model checkpoints for predicting tweet engagement, using domain-adapted IndoBERTweet and five-fold fine-tuning. | Python, NLP, Transformers |
+| [Face Mask Detection](https://github.com/jingaega/PCD-Final-Project-Face-Mask-Detection) | Image classification with webcam inference, transfer learning, and a Streamlit interface. | Python, MobileNetV2, OpenCV, Streamlit |
+| [Pixel Pet Companion](https://github.com/jingaega/pixel-pet-companion) | Offline virtual pet application with modular architecture, persistent state, and custom-rendered pixel graphics. | Flutter, Dart, Provider |
+| [Mushroom Classification](https://github.com/jingaega/Mushroom-Classification-with-Machine-Learning) | Comparative evaluation of classical machine learning algorithms on the UCI Mushroom dataset. | Python, scikit-learn |
+
+## Technical toolkit
+
+- **Languages:** Python, Dart, SQL, C++, JavaScript, R
+- **Application development:** Flutter, Firebase, HTML/CSS
+- **Data and machine learning:** pandas, scikit-learn, PyTorch
+- **Infrastructure:** PostgreSQL, Docker, Nginx, Git
+- **Design:** Figma
+
+## Current direction
+
+I am interested in the intersection of software engineering, machine learning, and biology, particularly computational approaches to understanding genomic data.
+
+---
