@@ -1,4 +1,4 @@
-# Hi, I'm Sora (Suara Jingga Yoe)
+# Sora
 
 **Full-stack developer building ERP software · Machine learning and bioinformatics**
 
